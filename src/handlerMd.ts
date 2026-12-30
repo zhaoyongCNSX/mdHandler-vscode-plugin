@@ -160,7 +160,7 @@ export class handler {
             "titleString": "",
             "tocString": ""
         };
-        let reg :RegExp = /^(#+)[\d\. ]*(.+)$/;
+        let reg :RegExp = /^(#+) *(?:\d+(?:\.\d+)*\. +)?(.+)$/;
         if (reg.test(text) === false) {
             return rtnVal;
         } 
